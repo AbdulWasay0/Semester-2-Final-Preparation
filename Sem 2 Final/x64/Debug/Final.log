@@ -1,0 +1,3 @@
+﻿  Final.cpp
+E:\Final\Final.cpp(566): warning C4715: 'Stacks<int>::pop': not all control paths return a value
+  Final.vcxproj -> E:\Final\x64\Debug\Final.exe
